@@ -9,9 +9,9 @@ const SearchBar = () => {
 
   const fetchMovies = async () => {
     if (!query) return;
-    const response = await axios.get('https://api.themoviedb.org/3/search/movie', {
-      params: { api_key: 'YOUR_API_KEY', query },
-    });
+    const response = await axios.get(
+  `https://api.themoviedb.org/3/movie/popular?api_key=${import.meta.env.VITE_TMDB_API_KEY}`
+) 
     setMovies(response.data.results);
   };
 

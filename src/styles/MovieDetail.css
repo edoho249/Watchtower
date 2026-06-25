@@ -57,3 +57,154 @@
     text-align: center;
   }
 }
+
+
+
+.movie-detail-page {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+}
+
+.back-button {
+  display: inline-block;
+  margin: 20px;
+  color: #e50914;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.movie-backdrop {
+  background-size: cover;
+  background-position: center;
+  min-height: 70vh;
+}
+
+.backdrop-overlay {
+  background: rgba(0, 0, 0, 0.8);
+  min-height: 70vh;
+  padding: 40px;
+}
+
+.movie-detail-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.movie-poster {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.movie-info {
+  flex: 1;
+}
+
+.movie-info h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.movie-info p {
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.overview {
+  margin-top: 20px;
+  font-size: 1.05rem;
+}
+
+.trailer-section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.trailer-section h2 {
+  margin-bottom: 20px;
+}
+
+.trailer-section iframe {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+}
+
+.loading {
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .movie-detail-content {
+    gap: 25px;
+  }
+
+  .movie-poster {
+    width: 260px;
+  }
+
+  .movie-info h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .backdrop-overlay {
+    padding: 20px;
+  }
+
+  .movie-detail-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .movie-poster {
+    width: 250px;
+  }
+
+  .movie-info h1 {
+    font-size: 2rem;
+  }
+
+  .movie-info {
+    width: 100%;
+  }
+
+  .trailer-section iframe {
+    height: 300px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .movie-poster {
+    width: 200px;
+  }
+
+  .movie-info h1 {
+    font-size: 1.6rem;
+  }
+
+  .movie-info p {
+    font-size: 0.95rem;
+  }
+
+  .trailer-section iframe {
+    height: 220px;
+  }
+
+  .back-button {
+    margin: 15px;
+    font-size: 0.9rem;
+  }
+}
